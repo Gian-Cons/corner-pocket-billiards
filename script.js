@@ -1,5 +1,5 @@
 const form = document.querySelector('#reservation');
-const { player, date, start, duration } = form.elements;
+const { player, table, date, start, duration } = form.elements;
 const feedback = document.querySelector('#feedback');
 const openingHour = 12;
 const closingHour = 22;
@@ -55,6 +55,6 @@ form.addEventListener('submit', (event) => {
   const day = new Date(date.value + 'T12:00').toLocaleDateString('en-US', {
     weekday: 'short', month: 'short', day: 'numeric', year: 'numeric'
   });
-  showFeedback('success', 'Table request complete.', name + ' requested a table for ' + day +
+  showFeedback('success', 'Table request complete.', name + ' requested ' + table.value + ' for ' + day +
     ', from ' + timeLabel(startHour) + ' to ' + timeLabel(endHour) + '.');
 });
