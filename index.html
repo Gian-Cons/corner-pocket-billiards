@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153e30">
+  <title>Request a table · Corner Pocket Billiards</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="mast"><span class="mark" aria-hidden="true">8</span><span>Corner Pocket <b>Billiards</b></span></header>
+  <main>
+    <section class="poster" aria-labelledby="page-title">
+      <div class="poster-copy">
+        <h1 id="page-title">Book a <br>table<span>.</span></h1>
+        <p class="hours">Open daily <span>·</span> Noon to 10 PM</p>
+      </div>
+      <div class="art" aria-hidden="true"><div class="line"></div><div class="ball stripe"><i>9</i></div><div class="ball eight"><i>8</i></div><div class="ball cue"></div></div>
+    </section>
+    <section class="panel" aria-labelledby="form-title">
+      <h2 id="form-title">Table request</h2>
+      <p class="instruction">Choose when you’d like to play. All fields are required.</p>
+      <form id="reservation">
+        <div class="field"><label for="player">Player name</label><input id="player" name="player" autocomplete="name" placeholder="Your name" maxlength="80" required></div>
+        <div class="field"><label for="date">Session date</label><input type="date" id="date" name="date" required></div>
+        <div class="time-row">
+          <div class="field"><label for="start">Start time</label><select id="start" name="start" aria-describedby="hours-help" required><option value="">Choose time</option></select></div>
+          <div class="field"><label for="duration">Duration</label><select id="duration" name="duration" aria-describedby="hours-help" required>
+            <option value="">Choose duration</option><option value="60">1 hour</option><option value="120">2 hours</option><option value="180">3 hours</option>
+          </select></div>
+        </div>
+        <p id="hours-help">Sessions must finish by 10 PM.</p>
+        <button type="submit">Request a table</button>
+        <div id="feedback" role="status" aria-live="polite" aria-atomic="true"></div>
+      </form>
+    </section>
+  </main>
+  <footer>Corner Pocket Billiards <span>Practice booking page · Sample requests only</span></footer>
+</body>
+</html>
