@@ -20,11 +20,23 @@
     </section>
     <section class="panel" aria-labelledby="form-title">
       <h2 id="form-title">Table request</h2>
-      <p class="instruction">Choose when you’d like to play. All fields are required.</p>
+      <p class="instruction">Choose your table and when you’d like to play. All fields are required.</p>
       <form id="reservation">
         <div class="field"><label for="player">Player name</label><input id="player" name="player" autocomplete="name" placeholder="Your name" maxlength="80" required></div>
-        <div class="field"><label for="date">Session date</label><input type="date" id="date" name="date" required></div>
-        <div class="time-row">
+        <div class="field-row booking-row">
+          <div class="field">
+            <label for="table">Pool table</label>
+            <select id="table" name="table" required>
+              <option value="">Choose a table</option>
+              <option>Table 1</option>
+              <option>Table 2</option>
+              <option>Table 3</option>
+              <option>Table 4</option>
+            </select>
+          </div>
+          <div class="field"><label for="date">Session date</label><input type="date" id="date" name="date" required></div>
+        </div>
+        <div class="field-row">
           <div class="field"><label for="start">Start time</label><select id="start" name="start" aria-describedby="hours-help" required><option value="">Choose time</option></select></div>
           <div class="field"><label for="duration">Duration</label><select id="duration" name="duration" aria-describedby="hours-help" required>
             <option value="">Choose duration</option><option value="60">1 hour</option><option value="120">2 hours</option><option value="180">3 hours</option>
@@ -36,6 +48,5 @@
       </form>
     </section>
   </main>
-  <footer>Corner Pocket Billiards <span>Practice booking page · Sample requests only</span></footer>
 </body>
 </html>
